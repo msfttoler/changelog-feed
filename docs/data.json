@@ -6,7 +6,7 @@
       "title": "Visual Studio (Preview): Version 17.14.38",
       "description": "Released August 11th, 2026 Top bug fixesFrom the communityGithub Copilot Chat Window: System.ObjectDisposedException: Cannot access a disposed object. Object name: 'ServiceHub.Host.dotnet.HostServices+LazyServiceBroker'.Feedback ticket Security advisories addressedCVEDescription.NET Information Disclosure VulnerabilityCVE-2026-62898Use after free in Microsoft QUIC allows an unauthorized attacker to disclose information over a network..NET Security Feature Bypass VulnerabilityCVE-2026-62899Incons",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview",
         "copilot"
@@ -24,7 +24,7 @@
       "title": "Visual Studio (Preview): Version 17.14.36",
       "description": "Released July 14th, 2026 Top bug fixesFrom the communityUpdated MinGit to version 2.54.0.2Out-of-process extensions in Visual Studio now default to the .NET 10 runtimeUpdate GitHub Copilot to support Azure MCP 2.0.4 Security advisories addressedCVEDescription.NET Elevation of Privilege VulnerabilityCVE-2026-47300An elevation of privilege vulnerability exists in the ASP.NET Core Negotiate authentication handler where the LdapAdapter does not properly validate LDAP queries, allowing an authenticat",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview",
         "copilot"
@@ -42,7 +42,7 @@
       "title": "Visual Studio (Preview): Version 17.14.34",
       "description": "Released June 9th, 2026 Top bug fixesFrom the communityFix for GitHub Copilot not fetching functions saved to promptFeedback ticket Security advisories addressedCVEDescriptionSQLite Memory Corruption VulnerabilityCVE-2025-6965There exists a vulnerability in SQLite versions before 3.50.2 where the number of aggregate terms could exceed the number of columns available. This could lead to a memory corruption issue..NET SDK Elevation of Privilege VulnerabilityCVE-2026-45490dotnet.exe workload elevat",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview",
         "copilot"
@@ -60,7 +60,7 @@
       "title": "Visual Studio (Preview): Version 17.14.30",
       "description": "Released April 14th, 2026 Top bug fixesFrom the communityUpdate Node.js version for VS2022Feedback ticketUser stuck in permission waiting state for Copilot sessionFeedback ticket;Feedback ticketCopilot Opus 4.6 crashes with assistant messageFeedback ticketCopilot sessions errors out after session pauseFeedback ticketFix for encoding issues with non-ASCII charactersSupport for GitHub Copilot through Azure extension workload Security advisories addressedCVEDescription.NET Denial of Service Vulnera",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview",
         "copilot"
@@ -78,7 +78,7 @@
       "title": "Visual Studio (Preview): Version 17.14.26",
       "description": "Released February 10th, 2026 Top bug fixesFrom the communityVS extensions fail to update from private galleries that don't provide proper metadataFeedback ticket Security advisories addressedCVEDescriptionGithub Copilot and Visual Studio Remote Code Execution VulnerabilityCVE-2026-21256This security update addresses a vulnerability where Improper neutralization of special elements used in a command ('command injection') in GitHub Copilot and Visual Studio allows an unauthorized attacker to execu",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview",
         "copilot"
@@ -96,7 +96,7 @@
       "title": "Visual Studio (Preview): Version 17.14.12",
       "description": "Released August 12th, 2025 Security advisories addressedCVEDescritpionGitHub Copilot and Visual Studio Remote Code Execution VulnerabilityCVE-2025-53773This security update addresses a vulnerability where Copilot changes settings to set chat.tools.autoApprove to true",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview",
         "copilot"
@@ -114,7 +114,7 @@
       "title": "Visual Studio (Preview): Version 17.14.9",
       "description": "Released July 15th, 2025 Top bug fixesFrom the communityGitHub Copilot Agent Preview can't run terminal commands after running unit testsFeedback ticketCopilot file changes preview is emptyFeedback ticketEscape key doesn't close the find box in a XAML fileFeedback ticketFixed listing Android debug targets when there is an invalid Java executable in the PATH.Feedback ticketExtension update in VS 17.14Feedback ticketRemoved filtering on C++ #include completions so that full lists are shown when bo",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview",
         "copilot"
@@ -132,7 +132,7 @@
       "title": "Visual Studio (GA): Version 17.14.9",
       "description": "Released July 15th, 2025 Top bug fixesFrom the communityGitHub Copilot Agent Preview can't run terminal commands after running unit testsFeedback ticketCopilot file changes preview is emptyFeedback ticketEscape key doesn't close the find box in a XAML fileFeedback ticketFixed listing Android debug targets when there is an invalid Java executable in the PATH.Feedback ticketExtension update in VS 17.14Feedback ticketRemoved filtering on C++ #include completions so that full lists are shown when bo",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga",
         "copilot"
@@ -150,7 +150,7 @@
       "title": "Visual Studio (GA): Version 17.14.38",
       "description": "Released August 11th, 2026 Top bug fixesFrom the communityGithub Copilot Chat Window: System.ObjectDisposedException: Cannot access a disposed object. Object name: 'ServiceHub.Host.dotnet.HostServices+LazyServiceBroker'.Feedback ticket Security advisories addressedCVEDescription.NET Information Disclosure VulnerabilityCVE-2026-62898Use after free in Microsoft QUIC allows an unauthorized attacker to disclose information over a network..NET Security Feature Bypass VulnerabilityCVE-2026-62899Incons",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga",
         "copilot"
@@ -168,7 +168,7 @@
       "title": "Visual Studio (GA): Version 17.14.36",
       "description": "Released July 14th, 2026 Top bug fixesFrom the communityUpdated MinGit to version 2.54.0.2Out-of-process extensions in Visual Studio now default to the .NET 10 runtimeUpdate GitHub Copilot to support Azure MCP 2.0.4 Security advisories addressedCVEDescription.NET Elevation of Privilege VulnerabilityCVE-2026-47300An elevation of privilege vulnerability exists in the ASP.NET Core Negotiate authentication handler where the LdapAdapter does not properly validate LDAP queries, allowing an authenticat",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga",
         "copilot"
@@ -186,7 +186,7 @@
       "title": "Visual Studio (GA): Version 17.14.34",
       "description": "Released June 9th, 2026 Top bug fixesFrom the communityFix for GitHub Copilot not fetching functions saved to promptFeedback ticket Security advisories addressedCVEDescriptionSQLite Memory Corruption VulnerabilityCVE-2025-6965There exists a vulnerability in SQLite versions before 3.50.2 where the number of aggregate terms could exceed the number of columns available. This could lead to a memory corruption issue..NET SDK Elevation of Privilege VulnerabilityCVE-2026-45490dotnet.exe workload elevat",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga",
         "copilot"
@@ -204,7 +204,7 @@
       "title": "Visual Studio (GA): Version 17.14.30",
       "description": "Released April 14th, 2026 Top bug fixesFrom the communityUpdate Node.js version for VS2022Feedback ticketUser stuck in permission waiting state for Copilot sessionFeedback ticket;Feedback ticketCopilot Opus 4.6 crashes with assistant messageFeedback ticketCopilot sessions errors out after session pauseFeedback ticketFix for encoding issues with non-ASCII charactersSupport for GitHub Copilot through Azure extension workload Security advisories addressedCVEDescription.NET Denial of Service Vulnera",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga",
         "copilot"
@@ -222,7 +222,7 @@
       "title": "Visual Studio (GA): Version 17.14.26",
       "description": "Released February 10th, 2026 Top bug fixesFrom the communityVS extensions fail to update from private galleries that don't provide proper metadataFeedback ticket Security advisories addressedCVEDescriptionGithub Copilot and Visual Studio Remote Code Execution VulnerabilityCVE-2026-21256This security update addresses a vulnerability where Improper neutralization of special elements used in a command ('command injection') in GitHub Copilot and Visual Studio allows an unauthorized attacker to execu",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga",
         "copilot"
@@ -240,10 +240,30 @@
       "title": "Visual Studio (GA): Version 17.14.12",
       "description": "Released August 12th, 2025 Security advisories addressedCVEDescritpionGitHub Copilot and Visual Studio Remote Code Execution VulnerabilityCVE-2025-53773This security update addresses a vulnerability where Copilot changes settings to set chat.tools.autoApprove to true",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga",
         "copilot"
+      ],
+      "surfaces": [],
+      "is_copilot": true,
+      "score": 65,
+      "severity": "high",
+      "ai_summary": "",
+      "highlight": false
+    },
+    {
+      "id": "02f8a2c0a345",
+      "source": "github",
+      "title": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
+      "description": "In this changelog, five features in Copilot Code Review including Adaptive review effort, Max review effort, and Secret Protection AI Scan, are now generally available. A new 30% off discount for aut\u2026 The post Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount appeared first on The GitHub Blog .",
+      "link": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+      "published": "2026-12-15T15:42:40Z",
+      "tags": [
+        "improvement",
+        "copilot",
+        "application security",
+        "supply chain security"
       ],
       "surfaces": [],
       "is_copilot": true,
@@ -258,7 +278,7 @@
       "title": "Visual Studio (Preview): Version 17.14.40",
       "description": "Released September 8th, 2026 Top bug fixesFrom the communityVisual Studio now requires consent before opening debugger dump or memory snapshot files from UNC paths that fall outside a trusted folder, including sibling paths that only share the trusted folder's text prefix. Security advisories addressedCVEDescriptionSQLite Information Disclosure VulnerabilityCVE-2025-70873An information disclosure vulnerability exists in SQLite's zipfileInflate function when processing a specially crafted archive",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview"
       ],
@@ -275,7 +295,7 @@
       "title": "Visual Studio (Preview): Version 17.14.32",
       "description": "Released May 12th, 2026 Top bug fixesFrom the communityVisual Studio freezes every time after remote build CMake C++ DockerFeedback ticketChecking case of unsigned char vs. char fails with 19.44 works with 19.42Feedback ticketARM64 /EHa incorrect code motionFeedback ticket Security advisories addressedCVEDescriptionSQLite Memory Corruption VulnerabilityCVE-2025-6965There exists a vulnerability in SQLite versions before 3.50.2 where the number of aggregate terms could exceed the number of columns",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview"
       ],
@@ -292,7 +312,7 @@
       "title": "Visual Studio (Preview): Version 17.14.28",
       "description": "Released March 10th, 2026 Top bug fixesFrom the communityTrying to publish to a folder only builds and doesn't actually publish, unless extra optional components are installedFeedback ticketBug fix in MSVC optimizer that causes bad assembly code generation Security advisories addressedCVEDescription.NET Denial of Service VulnerabilityCVE-2026-26130A denial of service vulnerability exists in ASP.NET Core due to uncontrolled resource consumption..NET Elevation of Privilege VulnerabilityCVE-2026-26",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview"
       ],
@@ -309,7 +329,7 @@
       "title": "Visual Studio (Preview): Version 17.14.8",
       "description": "Released July 8th, 2025 Top bug fixesFrom the communityCan no longer build the net9.0-ios target of my MAUI projectFeedback ticketWhen setting the properties of a C# or VB.NET project, the \"Startup object\" dropdown will correctly show the objects you can choose from.Feedback ticketDocker containers are not showing up in Visual Studio for debugging.Feedback ticketUpdated the Visual Studio Installer to include the latest servicing release of the 10.0.26100 Windows SDK (10.0.26100.4188). Security a",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview"
       ],
@@ -326,7 +346,7 @@
       "title": "Visual Studio (Preview): Version 17.14.5",
       "description": "Released June 10th, 2025 Top bug fixesFrom the communityThe remote debugger via SSH hangs before hitting a breakpointFeedback ticket Security advisories addressedCVEDescritpionVisual Studio Remote Code Execution VulnerabilityCVE-2025-47959Improper neutralization of special elements used in a command ('command injection') in Visual Studio allows an authorized attacker to execute code over a network..NET and Visual Studio Remote Code Execution VulnerabilityCVE-2025-30399Untrusted search path in .N",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview"
       ],
@@ -343,7 +363,7 @@
       "title": "Visual Studio (Preview): Version 17.14.47",
       "description": "Released December 14th, 2026 Security Advisory Notices AdvisoryCVEDescriptionCVE-2026-105519CVE-2026-105519Security fix for IIS Express in Visual Studio",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview"
       ],
@@ -360,7 +380,7 @@
       "title": "Visual Studio (Preview): Version 17.14.46",
       "description": "Released December 8th, 2026 Security Advisory Notices AdvisoryCVEDescriptionCVE-2026-128145CVE-2026-128145.NET Denial of Service VulnerabilityCVE-2026-133285CVE-2026-133285.NET Denial of Service VulnerabilityCVE-2026-133286CVE-2026-133286.NET Denial of Service VulnerabilityCVE-2026-133293CVE-2026-133293.NET Remote Code Execution VulnerabilityCVE-2026-135352CVE-2026-135352Microsoft QUIC Remote Code Execution VulnerabilityCVE-2026-136563CVE-2026-136563Visual Studio Elevation of Privilege Vulnerabi",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview"
       ],
@@ -377,7 +397,7 @@
       "title": "Visual Studio (Preview): Version 17.14.45",
       "description": "Released November 10th, 2026 Security Advisory Notices AdvisoryCVEDescriptionCVE-2026-105437CVE-2026-105437Git for Windows / MinGit Security UpdateCVE-2026-105544CVE-2026-105544.NET SDK Elevation of Privilege VulnerabilityCVE-2026-109476CVE-2026-109476ASP.NET Core Information Disclosure VulnerabilityCVE-2026-109478CVE-2026-109478ASP.NET Core Denial of Service VulnerabilityCVE-2026-111497CVE-2026-111497Brotli Decoder Out-of-bounds Write VulnerabilityCVE-2026-111760CVE-2026-111760Git for Windows /",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview"
       ],
@@ -394,7 +414,7 @@
       "title": "Visual Studio (Preview): Version 17.14.44",
       "description": "Released October 29th, 2026 Security Advisory Notices AdvisoryCVEDescriptionCVE-2026-92392CVE-2026-92392libcurl HTTP/2 Upload Use-after-free VulnerabilityCVE-2026-111497CVE-2026-111497Brotli Decoder Out-of-bounds Write VulnerabilityCVE-2026-118147CVE-2026-118147Visual Studio Certificate Validation Vulnerability",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview"
       ],
@@ -411,7 +431,7 @@
       "title": "Visual Studio (Preview): Version 17.14.43",
       "description": "Released October 25th, 2026 Security Advisory Notices AdvisoryCVEDescriptionCVE-2026-70197CVE-2026-70197.NET Remote Code Execution VulnerabilityCVE-2026-111497CVE-2026-111497Brotli Decoder Out-of-bounds Write Vulnerability",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview"
       ],
@@ -428,12 +448,30 @@
       "title": "Visual Studio (Preview): Version 17.14.42",
       "description": "Released October 13th, 2026 Security Advisory Notices AdvisoryCVEDescriptionCVE-2026-105016CVE-2026-105016MsQuic Remote Code Execution VulnerabilityCVE-2026-103572CVE-2026-103572SSMS SQLtoolsMCPserver.exe Remote Code Execution VulnerabilityCVE-2026-102869CVE-2026-102869Visual Studio Microsoft.DiaSymReader.Native Type Confusion VulnerabilityCVE-2026-66822CVE-2026-66822.NET Information Disclosure VulnerabilityCVE-2026-58280CVE-2026-58280.NET Denial of Service VulnerabilityCVE-2026-69651CVE-2026-69",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview"
       ],
       "surfaces": [],
       "is_copilot": false,
+      "score": 60,
+      "severity": "high",
+      "ai_summary": "",
+      "highlight": false
+    },
+    {
+      "id": "d71259c76250",
+      "source": "github",
+      "title": "GitHub Copilot models deprecated on December 14, 2026",
+      "description": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku\u2026 The post GitHub Copilot models deprecated on December 14, 2026 appeared first on The GitHub Blog .",
+      "link": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+      "published": "2026-12-15T21:59:30Z",
+      "tags": [
+        "retired",
+        "copilot"
+      ],
+      "surfaces": [],
+      "is_copilot": true,
       "score": 60,
       "severity": "high",
       "ai_summary": "",
@@ -466,7 +504,7 @@
       "title": "Visual Studio (GA): Version 17.14.40",
       "description": "Released September 8th, 2026 Top bug fixesFrom the communityVisual Studio now requires consent before opening debugger dump or memory snapshot files from UNC paths that fall outside a trusted folder, including sibling paths that only share the trusted folder's text prefix. Security advisories addressedCVEDescriptionSQLite Information Disclosure VulnerabilityCVE-2025-70873An information disclosure vulnerability exists in SQLite's zipfileInflate function when processing a specially crafted archive",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga"
       ],
@@ -483,7 +521,7 @@
       "title": "Visual Studio (GA): Version 17.14.32",
       "description": "Released May 12th, 2026 Top bug fixesFrom the communityVisual Studio freezes every time after remote build CMake C++ DockerFeedback ticketChecking case of unsigned char vs. char fails with 19.44 works with 19.42Feedback ticketARM64 /EHa incorrect code motionFeedback ticket Security advisories addressedCVEDescriptionSQLite Memory Corruption VulnerabilityCVE-2025-6965There exists a vulnerability in SQLite versions before 3.50.2 where the number of aggregate terms could exceed the number of columns",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga"
       ],
@@ -500,7 +538,7 @@
       "title": "Visual Studio (GA): Version 17.14.28",
       "description": "Released March 10th, 2026 Top bug fixesFrom the communityTrying to publish to a folder only builds and doesn't actually publish, unless extra optional components are installedFeedback ticketBug fix in MSVC optimizer that causes bad assembly code generation Security advisories addressedCVEDescription.NET Denial of Service VulnerabilityCVE-2026-26130A denial of service vulnerability exists in ASP.NET Core due to uncontrolled resource consumption..NET Elevation of Privilege VulnerabilityCVE-2026-26",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga"
       ],
@@ -517,7 +555,7 @@
       "title": "Visual Studio (GA): Version 17.14.8",
       "description": "Released July 8th, 2025 Top bug fixesFrom the communityCan no longer build the net9.0-ios target of my MAUI projectFeedback ticketWhen setting the properties of a C# or VB.NET project, the \"Startup object\" dropdown will correctly show the objects you can choose from.Feedback ticketDocker containers are not showing up in Visual Studio for debugging.Feedback ticketUpdated the Visual Studio Installer to include the latest servicing release of the 10.0.26100 Windows SDK (10.0.26100.4188). Security a",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga"
       ],
@@ -534,7 +572,7 @@
       "title": "Visual Studio (GA): Version 17.14.5",
       "description": "Released June 10th, 2025 Top bug fixesFrom the communityThe remote debugger via SSH hangs before hitting a breakpointFeedback ticket Security advisories addressedCVEDescritpionVisual Studio Remote Code Execution VulnerabilityCVE-2025-47959Improper neutralization of special elements used in a command ('command injection') in Visual Studio allows an authorized attacker to execute code over a network..NET and Visual Studio Remote Code Execution VulnerabilityCVE-2025-30399Untrusted search path in .N",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga"
       ],
@@ -551,7 +589,7 @@
       "title": "Visual Studio (GA): Version 17.14.47",
       "description": "Released December 14th, 2026 Security Advisory Notices AdvisoryCVEDescriptionCVE-2026-105519CVE-2026-105519Security fix for IIS Express in Visual Studio",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga"
       ],
@@ -568,7 +606,7 @@
       "title": "Visual Studio (GA): Version 17.14.46",
       "description": "Released December 8th, 2026 Security Advisory Notices AdvisoryCVEDescriptionCVE-2026-128145CVE-2026-128145.NET Denial of Service VulnerabilityCVE-2026-133285CVE-2026-133285.NET Denial of Service VulnerabilityCVE-2026-133286CVE-2026-133286.NET Denial of Service VulnerabilityCVE-2026-133293CVE-2026-133293.NET Remote Code Execution VulnerabilityCVE-2026-135352CVE-2026-135352Microsoft QUIC Remote Code Execution VulnerabilityCVE-2026-136563CVE-2026-136563Visual Studio Elevation of Privilege Vulnerabi",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga"
       ],
@@ -585,7 +623,7 @@
       "title": "Visual Studio (GA): Version 17.14.45",
       "description": "Released November 10th, 2026 Security Advisory Notices AdvisoryCVEDescriptionCVE-2026-105437CVE-2026-105437Git for Windows / MinGit Security UpdateCVE-2026-105544CVE-2026-105544.NET SDK Elevation of Privilege VulnerabilityCVE-2026-109476CVE-2026-109476ASP.NET Core Information Disclosure VulnerabilityCVE-2026-109478CVE-2026-109478ASP.NET Core Denial of Service VulnerabilityCVE-2026-111497CVE-2026-111497Brotli Decoder Out-of-bounds Write VulnerabilityCVE-2026-111760CVE-2026-111760Git for Windows /",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga"
       ],
@@ -602,7 +640,7 @@
       "title": "Visual Studio (GA): Version 17.14.44",
       "description": "Released October 29th, 2026 Security Advisory Notices AdvisoryCVEDescriptionCVE-2026-92392CVE-2026-92392libcurl HTTP/2 Upload Use-after-free VulnerabilityCVE-2026-111497CVE-2026-111497Brotli Decoder Out-of-bounds Write VulnerabilityCVE-2026-118147CVE-2026-118147Visual Studio Certificate Validation Vulnerability",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga"
       ],
@@ -619,7 +657,7 @@
       "title": "Visual Studio (GA): Version 17.14.43",
       "description": "Released October 25th, 2026 Security Advisory Notices AdvisoryCVEDescriptionCVE-2026-70197CVE-2026-70197.NET Remote Code Execution VulnerabilityCVE-2026-111497CVE-2026-111497Brotli Decoder Out-of-bounds Write Vulnerability",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga"
       ],
@@ -636,63 +674,9 @@
       "title": "Visual Studio (GA): Version 17.14.42",
       "description": "Released October 13th, 2026 Security Advisory Notices AdvisoryCVEDescriptionCVE-2026-105016CVE-2026-105016MsQuic Remote Code Execution VulnerabilityCVE-2026-103572CVE-2026-103572SSMS SQLtoolsMCPserver.exe Remote Code Execution VulnerabilityCVE-2026-102869CVE-2026-102869Visual Studio Microsoft.DiaSymReader.Native Type Confusion VulnerabilityCVE-2026-66822CVE-2026-66822.NET Information Disclosure VulnerabilityCVE-2026-58280CVE-2026-58280.NET Denial of Service VulnerabilityCVE-2026-69651CVE-2026-69",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga"
-      ],
-      "surfaces": [],
-      "is_copilot": false,
-      "score": 50,
-      "severity": "high",
-      "ai_summary": "",
-      "highlight": false
-    },
-    {
-      "id": "22868dbcf409",
-      "source": "github",
-      "title": "npm to end direct publishing with bypass-2FA tokens",
-      "description": "npm is targeting February 28, 2027, to end direct publishing with granular access tokens (GATs) that bypass two-factor authentication (2FA). When the change takes effect, npm will automatically expir\u2026 The post npm to end direct publishing with bypass-2FA tokens appeared first on The GitHub Blog .",
-      "link": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
-      "published": "2026-12-14T20:10:38Z",
-      "tags": [
-        "retired",
-        "supply chain security"
-      ],
-      "surfaces": [],
-      "is_copilot": false,
-      "score": 50,
-      "severity": "high",
-      "ai_summary": "",
-      "highlight": false
-    },
-    {
-      "id": "4261e1d82f34",
-      "source": "github",
-      "title": "Package firewall now supports Python packages",
-      "description": "GitHub package firewall now checks Python packages pulled from PyPI against your enterprise's policy, extending the protection that previously covered only npm packages. The post Package firewall now supports Python packages appeared first on The GitHub Blog .",
-      "link": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/",
-      "published": "2026-12-14T18:23:16Z",
-      "tags": [
-        "improvement",
-        "supply chain security"
-      ],
-      "surfaces": [],
-      "is_copilot": false,
-      "score": 50,
-      "severity": "high",
-      "ai_summary": "",
-      "highlight": false
-    },
-    {
-      "id": "8f7aa77710cb",
-      "source": "github",
-      "title": "View and remove organization access to your npm packages",
-      "description": "You can now view and remove organization access from a new Organizations section in your package settings on npmjs.com. This section is available if you maintain an npm package and have access grante\u2026 The post View and remove organization access to your npm packages appeared first on The GitHub Blog .",
-      "link": "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/",
-      "published": "2026-12-10T17:57:14Z",
-      "tags": [
-        "improvement",
-        "supply chain security"
       ],
       "surfaces": [],
       "is_copilot": false,
@@ -720,12 +704,12 @@
       "highlight": false
     },
     {
-      "id": "f4371b29260f",
+      "id": "bb5fc5c33699",
       "source": "vscode",
-      "title": "VS Code v1_150: Deprecated features and settings",
-      "description": "New deprecations in this release None Upcoming deprecations",
-      "link": "https://code.visualstudio.com/updates/v1_150",
-      "published": "2026-12-15T00:47:03.955493Z",
+      "title": "VS Code v1_151: Deprecated features and settings",
+      "description": "New deprecations in this release VS Code desktop onmacOS Ventura(version 13),macOS Sonoma(version 14), and32-bit ARM Linux (armhf)is no longer supported. VS Code1.150is the last release for these platforms. Refer to our FAQ onold macOS versionsand32-bit ARM Linuxfor additional information. Upcoming deprecations",
+      "link": "https://code.visualstudio.com/updates/v1_151",
+      "published": "2026-12-16T01:58:20.082345Z",
       "tags": [],
       "surfaces": [],
       "is_copilot": false,
@@ -761,7 +745,7 @@
       "title": "Visual Studio (Preview): Version 17.14.41",
       "description": "Released September 15th, 2026 Top bug fixesFrom the communityCorrects an issue causing bad codegen when dereferencing a pointer to a based pointer.Fixed an issue where builds could fail if an MSBuild task usedSystem.Configuration.ConfigurationManager.VS will no longer create or update the .github/copilot-instructions.md file when opening a solution.Feedback ticket",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview",
         "copilot"
@@ -779,7 +763,7 @@
       "title": "Visual Studio (Preview): Version 17.14.37",
       "description": "Released July 22nd, 2026 Top bug fixesFrom the communityFixing Copilot query returns internal error for invalid max_output_token < 16Feedback ticketEnabling Next Edit suggestions by default in v17.14",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview",
         "copilot"
@@ -797,7 +781,7 @@
       "title": "Visual Studio (Preview): Version 17.14.35",
       "description": "Released June 16th, 2026 Top bug fixesFrom the communityImproves messaging to better reflect additional Copilot usage and plan limits under usage-based billingUpdated localize content to provide customers with the latest localized experience across supported languages",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview",
         "copilot"
@@ -815,7 +799,7 @@
       "title": "Visual Studio (Preview): Version 17.14.31",
       "description": "Released April 21th, 2026 Top bug fixesFrom the communitySome applications using ASAN experience long build timeFeedback ticketGithub Copilot for Azure extension Query Azure Resource Graph tool failsFeedback ticket",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview",
         "copilot"
@@ -833,7 +817,7 @@
       "title": "Visual Studio (Preview): Version 17.14.29",
       "description": "Released March 17th, 2026 Top bug fixesFrom the communityCopilot hangs in agent mode when using multi-line terminal commands to edit or access filesFeedback ticketUpgrade to VS 17.14 broke IntelliSense for projects built with ClangFeedback ticketMulti-line commands issues by model hang when Posh is enabled in PowerShellFeedback ticketFix AddressSanitizer compatibility issue with Xbox Game OS",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview",
         "copilot"
@@ -851,7 +835,7 @@
       "title": "Visual Studio (Preview): Version 17.14.27",
       "description": "Released February 18th, 2026 Top bug fixesFrom the communityAnalyze with Copilot response stopped abruptly mid streamFeedback ticketUpdating the installer to include the latest servicing release of the 10.0.26100 Windows SDK (10.0.26100.7705)Feedback ticketBug fix in MSVC optimizer that causes bad assembly code generation",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview",
         "copilot"
@@ -869,7 +853,7 @@
       "title": "Visual Studio (Preview): Version 17.14.25",
       "description": "Released January 20th, 2026 Top bug fixesFrom the communityCopilot edit_file fails with DocumentId null error for XAML files.Feedback ticketAnalyzers crashing in 9.0.309 when used in msbuild",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview",
         "copilot"
@@ -887,7 +871,7 @@
       "title": "Visual Studio (Preview): Version 17.14.24",
       "description": "Released January 13th, 2026 Top bug fixesFrom the communityVisual Studio 2022 doesn't update through the Extension manager fails for our WPF Extension.Feedback ticketCannot change Copilot settingsFeedback ticket",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview",
         "copilot"
@@ -905,7 +889,7 @@
       "title": "Visual Studio (Preview): Version 17.14.22",
       "description": "Released December 9th, 2025 Top bug fixesFrom the communityAddress Sanitizer's start address for thread local variables seems incorrectFeedback ticketx64 Emulator crash when an ARM64EC thread calls an x64 coroutine that calls another ARM64EC coroutineFeedback ticketThe extension is not updating and uninstalling properly through the Visual Studio Marketplace.Feedback ticketCopilot review/diff fails with \"Must be on view's current snapshot\" error in Visual StudioFeedback ticketFixed a bug seen in ",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview",
         "copilot"
@@ -923,7 +907,7 @@
       "title": "Visual Studio (Preview): Version 17.14.20",
       "description": "Released November 11th, 2025 Top bug fixesFrom the communityGitHub Copilot Chat not showing Chat Text, only CodeFeedback ticketCopilot Language Server recognized as a threat by McAfee antivirus in VS 2026Feedback ticketDebug output not Valid, Visual Studio Analyze with Copilot in DebugFeedback ticketFixed integer overflow in std::stable_sort and std::ranges::stable_sort when sorting huge inputs (over a billion 1-byte elements) on x86.Fixed a crash in the vectorized implementations of std::wstrin",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview",
         "copilot"
@@ -941,7 +925,7 @@
       "title": "Visual Studio (Preview): Version 17.14.19",
       "description": "Released October 27th, 2025 Top bug fixesFrom the communityCopilot Language Server recognized as a threat by McAfee antivirusFeedback ticket",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview",
         "copilot"
@@ -959,7 +943,7 @@
       "title": "Visual Studio (Preview): Version 17.14.17",
       "description": "Released October 14th, 2025 Top bug fixesFrom the community.NET Upgrade Assistant extension is no longer compatible with Visual Studio Enterprise 17.14.36518.9Feedback ticketFixed a potential crash when evaluating C++ expressions during debugging.Feedback ticketCopilot chat window theme conflicts with theme settingsFeedback ticketUsing copilot to debug an exception in Android never worksFeedback ticketFixed a bug with the Copilot Profiler Agent where it failed to create a BenchmarkDotNet benchma",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview",
         "copilot"
@@ -977,7 +961,7 @@
       "title": "Visual Studio (Preview): Version 17.14.15",
       "description": "Released September 16th, 2025 Top bug fixesFrom the communityImprove GitHub Copilot Resilience to Internet Disruptions in Visual StudioFeedback ticketASAN false use-after-scope positive when access happens in exception handlerFeedback ticketC++ dynamic debugging initialises static locals incorrectlyFeedback ticket\"LINK : error LNK2001: unresolved external symbol\" after upgrading to VS 17.14.5Feedback ticketKASAN drivers fail to link referencing wide string functions (wcscat, wcscpy, wcsncpy)Feed",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview",
         "copilot"
@@ -995,7 +979,7 @@
       "title": "Visual Studio (Preview): Version 17.14.13",
       "description": "Released August 19th, 2025 Top bug fixesFrom the communityVS 2022 v17.14.11 cannot load mcp serversFeedback ticketCopilot Agent mode breaks and cannot be recovered in this thread: System.ArgumentException: Illegal characters in path EditsFunctionHandler GetErrorsAsyncFeedback ticketLive Visual Tree and Live Property Explorer not workingFeedback ticketFixed an issue where missing string values were incorrectly written as empty strings in localized RESX files, leading to empty strings being return",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview",
         "copilot"
@@ -1013,7 +997,7 @@
       "title": "Visual Studio (Preview): Version 17.14.10",
       "description": "Released July 29th, 2025 Top bug fixesFrom the communityAfter Update to 17.14.8 I'm unable to build iOS-ProjectsFeedback ticketExtension update in VS 17.14Feedback ticketAgent mode unusable due to model_max_prompt_tokens_exceededFeedback ticketGithub Copilot hangs in Visual Studio when running dotnet commandsFeedback ticketThe GitHub Copilot UI in Visual Studio does not automatically update the MCP server dynamic tool listFeedback ticketVisual studio debugging option \"Always run untrusted source",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview",
         "copilot"
@@ -1031,7 +1015,7 @@
       "title": "Visual Studio (Preview): Version 17.14.7",
       "description": "Released June 23rd, 2025 Top bug fixesFrom the communityGitHub Copilot Chat Error: \"Could not parse ov\" - Persistent IssueFeedback ticketFixed an issue when an include path was quoted with whitespace between the compiler option and the path, none of the files in the path would show up in the include completion list.Feedback ticketEscape not detected in Developer PowerShell in 17.14Feedback ticketUpdated to VS 17.14 - NCrunch 5.10.0.7 breaksFeedback ticketUnable to build VB.NET app in VS2022 17.1",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview",
         "copilot"
@@ -1049,7 +1033,7 @@
       "title": "Visual Studio (Preview): Version 17.14.6",
       "description": "Released June 17th, 2025 Top bug fixesFrom the communityVS 17.14 regression: ASAN bad codegen with x64 Release configurationFeedback ticketSanitizer Coverage Produces Bad CodegenFeedback ticketFixed an issue where Razor formatting would sometimes appear to do nothing for specific syntax patterns or configurations.Feedback ticketGitHub Copilot Agent Preview can't run terminal commands after running unit testsFeedback ticketWhen EventTrigger's routing event is Loaded, the Storyboard cannot find th",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview",
         "copilot"
@@ -1067,7 +1051,7 @@
       "title": "Visual Studio (GA): Version 17.14.6",
       "description": "Released June 17th, 2025 Top bug fixesFrom the communityVS 17.14 regression: ASAN bad codegen with x64 Release configurationFeedback ticketSanitizer Coverage Produces Bad CodegenFeedback ticketFixed an issue where Razor formatting would sometimes appear to do nothing for specific syntax patterns or configurations.Feedback ticketGitHub Copilot Agent Preview can't run terminal commands after running unit testsFeedback ticketWhen EventTrigger's routing event is Loaded, the Storyboard cannot find th",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga",
         "copilot"
@@ -1080,17 +1064,14 @@
       "highlight": false
     },
     {
-      "id": "b3a2a4699990",
-      "source": "github",
-      "title": "Decision models in GitHub Copilot",
-      "description": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog .",
-      "link": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
-      "published": "2026-12-12T20:14:56Z",
+      "id": "308cf0411f92",
+      "source": "vscode",
+      "title": "VS Code v1_151: Chat",
+      "description": "Image generation in Copilot is generally available Settings:chat.copilot.imageGeneration.modelOpen in VS CodeOpen in VS Code Insiders,chat.copilot.imageGeneration.watermarkOpen in VS CodeOpen in VS Code Insiders When you need a mockup for a prototype or an illustration for a README, you don't have to switch to a separate tool and import the result.Image generation, introduced as a preview inVS Code 1.144, is now generally available. Describe the image you need in aCopilot harnesssession to get a",
+      "link": "https://code.visualstudio.com/updates/v1_151",
+      "published": "2026-12-16T01:58:20.082222Z",
       "tags": [
-        "release",
-        "copilot",
-        "cli",
-        "models"
+        "copilot"
       ],
       "surfaces": [],
       "is_copilot": true,
@@ -1100,16 +1081,53 @@
       "highlight": false
     },
     {
-      "id": "d099b972c445",
+      "id": "628fd5e50f67",
       "source": "github",
-      "title": "Programmatic tool calling in GitHub Copilot",
-      "description": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog .",
-      "link": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
-      "published": "2026-12-10T19:34:24Z",
+      "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+      "description": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot. The post Kimi K3.1 Pro is now available in GitHub Copilot appeared first on The GitHub Blog .",
+      "link": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+      "published": "2026-12-15T21:31:11Z",
+      "tags": [
+        "improvement",
+        "copilot"
+      ],
+      "surfaces": [],
+      "is_copilot": true,
+      "score": 35,
+      "severity": "medium",
+      "ai_summary": "",
+      "highlight": false
+    },
+    {
+      "id": "8ad938bbb2da",
+      "source": "github",
+      "title": "GitHub Noodles is in technical preview",
+      "description": "GitHub became the system of record for code through commits, pull requests, reviews, and checks. Those primitives gave teams a shared way to trust software together. The post GitHub Noodles is in technical preview appeared first on The GitHub Blog .",
+      "link": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/",
+      "published": "2026-12-15T15:42:40Z",
       "tags": [
         "release",
+        "collaboration tools",
+        "copilot"
+      ],
+      "surfaces": [],
+      "is_copilot": true,
+      "score": 35,
+      "severity": "medium",
+      "ai_summary": "",
+      "highlight": false
+    },
+    {
+      "id": "7b5d42ab0755",
+      "source": "copilot-app",
+      "title": "GitHub Copilot App v1.8.0",
+      "description": "What's new in v1.8.0\n\n Highlights\n\n- MCP Apps are now enabled by default, letting MCP servers show interactive app interfaces in the app.\n- Connector details now show a Learn more link and the provider's MCP endpoint URLs, including regional endpoints.\n- Customize resources from GitHub are now available to all users by default.\n- Library groups can now be collapsed and expanded, with item counts shown on each group heading.\n- Fixed macOS freezes and 100% CPU usage, particularly when browsing Cus",
+      "link": "https://github.com/github/app/releases/tag/v1.8.0",
+      "published": "2026-12-15T04:01:24Z",
+      "tags": [
         "copilot",
-        "cli"
+        "copilot-app",
+        "release"
       ],
       "surfaces": [
         "copilot-app"
@@ -1273,7 +1291,7 @@
       "title": "Visual Studio (GA): Version 17.14.41",
       "description": "Released September 15th, 2026 Top bug fixesFrom the communityCorrects an issue causing bad codegen when dereferencing a pointer to a based pointer.Fixed an issue where builds could fail if an MSBuild task usedSystem.Configuration.ConfigurationManager.VS will no longer create or update the .github/copilot-instructions.md file when opening a solution.Feedback ticket",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga",
         "copilot"
@@ -1291,7 +1309,7 @@
       "title": "Visual Studio (GA): Version 17.14.37",
       "description": "Released July 22nd, 2026 Top bug fixesFrom the communityFixing Copilot query returns internal error for invalid max_output_token < 16Feedback ticketEnabling Next Edit suggestions by default in v17.14",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga",
         "copilot"
@@ -1309,7 +1327,7 @@
       "title": "Visual Studio (GA): Version 17.14.35",
       "description": "Released June 16th, 2026 Top bug fixesFrom the communityImproves messaging to better reflect additional Copilot usage and plan limits under usage-based billingUpdated localize content to provide customers with the latest localized experience across supported languages",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga",
         "copilot"
@@ -1327,7 +1345,7 @@
       "title": "Visual Studio (GA): Version 17.14.31",
       "description": "Released April 21th, 2026 Top bug fixesFrom the communitySome applications using ASAN experience long build timeFeedback ticketGithub Copilot for Azure extension Query Azure Resource Graph tool failsFeedback ticket",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga",
         "copilot"
@@ -1345,7 +1363,7 @@
       "title": "Visual Studio (GA): Version 17.14.29",
       "description": "Released March 17th, 2026 Top bug fixesFrom the communityCopilot hangs in agent mode when using multi-line terminal commands to edit or access filesFeedback ticketUpgrade to VS 17.14 broke IntelliSense for projects built with ClangFeedback ticketMulti-line commands issues by model hang when Posh is enabled in PowerShellFeedback ticketFix AddressSanitizer compatibility issue with Xbox Game OS",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga",
         "copilot"
@@ -1363,7 +1381,7 @@
       "title": "Visual Studio (GA): Version 17.14.27",
       "description": "Released February 18th, 2026 Top bug fixesFrom the communityAnalyze with Copilot response stopped abruptly mid streamFeedback ticketUpdating the installer to include the latest servicing release of the 10.0.26100 Windows SDK (10.0.26100.7705)Feedback ticketBug fix in MSVC optimizer that causes bad assembly code generation",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga",
         "copilot"
@@ -1381,7 +1399,7 @@
       "title": "Visual Studio (GA): Version 17.14.25",
       "description": "Released January 20th, 2026 Top bug fixesFrom the communityCopilot edit_file fails with DocumentId null error for XAML files.Feedback ticketAnalyzers crashing in 9.0.309 when used in msbuild",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga",
         "copilot"
@@ -1399,7 +1417,7 @@
       "title": "Visual Studio (GA): Version 17.14.24",
       "description": "Released January 13th, 2026 Top bug fixesFrom the communityVisual Studio 2022 doesn't update through the Extension manager fails for our WPF Extension.Feedback ticketCannot change Copilot settingsFeedback ticket",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga",
         "copilot"
@@ -1417,7 +1435,7 @@
       "title": "Visual Studio (GA): Version 17.14.22",
       "description": "Released December 9th, 2025 Top bug fixesFrom the communityAddress Sanitizer's start address for thread local variables seems incorrectFeedback ticketx64 Emulator crash when an ARM64EC thread calls an x64 coroutine that calls another ARM64EC coroutineFeedback ticketThe extension is not updating and uninstalling properly through the Visual Studio Marketplace.Feedback ticketCopilot review/diff fails with \"Must be on view's current snapshot\" error in Visual StudioFeedback ticketFixed a bug seen in ",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga",
         "copilot"
@@ -1435,7 +1453,7 @@
       "title": "Visual Studio (GA): Version 17.14.20",
       "description": "Released November 11th, 2025 Top bug fixesFrom the communityGitHub Copilot Chat not showing Chat Text, only CodeFeedback ticketCopilot Language Server recognized as a threat by McAfee antivirus in VS 2026Feedback ticketDebug output not Valid, Visual Studio Analyze with Copilot in DebugFeedback ticketFixed integer overflow in std::stable_sort and std::ranges::stable_sort when sorting huge inputs (over a billion 1-byte elements) on x86.Fixed a crash in the vectorized implementations of std::wstrin",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga",
         "copilot"
@@ -1453,7 +1471,7 @@
       "title": "Visual Studio (GA): Version 17.14.19",
       "description": "Released October 27th, 2025 Top bug fixesFrom the communityCopilot Language Server recognized as a threat by McAfee antivirusFeedback ticket",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga",
         "copilot"
@@ -1471,7 +1489,7 @@
       "title": "Visual Studio (GA): Version 17.14.17",
       "description": "Released October 14th, 2025 Top bug fixesFrom the community.NET Upgrade Assistant extension is no longer compatible with Visual Studio Enterprise 17.14.36518.9Feedback ticketFixed a potential crash when evaluating C++ expressions during debugging.Feedback ticketCopilot chat window theme conflicts with theme settingsFeedback ticketUsing copilot to debug an exception in Android never worksFeedback ticketFixed a bug with the Copilot Profiler Agent where it failed to create a BenchmarkDotNet benchma",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga",
         "copilot"
@@ -1489,7 +1507,7 @@
       "title": "Visual Studio (GA): Version 17.14.15",
       "description": "Released September 16th, 2025 Top bug fixesFrom the communityImprove GitHub Copilot Resilience to Internet Disruptions in Visual StudioFeedback ticketASAN false use-after-scope positive when access happens in exception handlerFeedback ticketC++ dynamic debugging initialises static locals incorrectlyFeedback ticket\"LINK : error LNK2001: unresolved external symbol\" after upgrading to VS 17.14.5Feedback ticketKASAN drivers fail to link referencing wide string functions (wcscat, wcscpy, wcsncpy)Feed",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga",
         "copilot"
@@ -1507,7 +1525,7 @@
       "title": "Visual Studio (GA): Version 17.14.13",
       "description": "Released August 19th, 2025 Top bug fixesFrom the communityVS 2022 v17.14.11 cannot load mcp serversFeedback ticketCopilot Agent mode breaks and cannot be recovered in this thread: System.ArgumentException: Illegal characters in path EditsFunctionHandler GetErrorsAsyncFeedback ticketLive Visual Tree and Live Property Explorer not workingFeedback ticketFixed an issue where missing string values were incorrectly written as empty strings in localized RESX files, leading to empty strings being return",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga",
         "copilot"
@@ -1525,7 +1543,7 @@
       "title": "Visual Studio (GA): Version 17.14.10",
       "description": "Released July 29th, 2025 Top bug fixesFrom the communityAfter Update to 17.14.8 I'm unable to build iOS-ProjectsFeedback ticketExtension update in VS 17.14Feedback ticketAgent mode unusable due to model_max_prompt_tokens_exceededFeedback ticketGithub Copilot hangs in Visual Studio when running dotnet commandsFeedback ticketThe GitHub Copilot UI in Visual Studio does not automatically update the MCP server dynamic tool listFeedback ticketVisual studio debugging option \"Always run untrusted source",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga",
         "copilot"
@@ -1543,7 +1561,7 @@
       "title": "Visual Studio (GA): Version 17.14.7",
       "description": "Released June 23rd, 2025 Top bug fixesFrom the communityGitHub Copilot Chat Error: \"Could not parse ov\" - Persistent IssueFeedback ticketFixed an issue when an include path was quoted with whitespace between the compiler option and the path, none of the files in the path would show up in the include completion list.Feedback ticketEscape not detected in Developer PowerShell in 17.14Feedback ticketUpdated to VS 17.14 - NCrunch 5.10.0.7 breaksFeedback ticketUnable to build VB.NET app in VS2022 17.1",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga",
         "copilot"
@@ -1556,46 +1574,12 @@
       "highlight": false
     },
     {
-      "id": "64f108eeb2e2",
-      "source": "vscode",
-      "title": "VS Code v1_150: Thank you",
-      "description": "Contributions tovscode: @gdomingu (Gabe D): Update copilotUpgrade path for GitHub settingsPR #346089@Orrison (Kevin Ullyott): Inbox mode: use a date and time picker for custom SnoozePR #352032@Project516 (project516): fix: use XDG_RUNTIME_DIR for long portable IPC socket pathsPR #351688 Contributions tonode-pty:",
-      "link": "https://code.visualstudio.com/updates/v1_150",
-      "published": "2026-12-15T00:47:03.955515Z",
-      "tags": [
-        "copilot"
-      ],
-      "surfaces": [],
-      "is_copilot": true,
-      "score": 25,
-      "severity": "medium",
-      "ai_summary": "",
-      "highlight": false
-    },
-    {
-      "id": "b00dd76b8bc7",
-      "source": "vscode",
-      "title": "VS Code v1_151: December 11, 2026",
-      "description": "Add experimental support for handing off a Copilot harness session to another custom agent without starting a new conversation.#352829: Support custom agent handoffs in the Agent Host",
-      "link": "https://code.visualstudio.com/updates/v1_151",
-      "published": "2026-12-15T00:47:03.558473Z",
-      "tags": [
-        "copilot"
-      ],
-      "surfaces": [],
-      "is_copilot": true,
-      "score": 25,
-      "severity": "medium",
-      "ai_summary": "",
-      "highlight": false
-    },
-    {
-      "id": "031cbdb51e66",
+      "id": "bf6b1659f65c",
       "source": "github",
-      "title": "GPT-6.3 Astra in GitHub Copilot",
-      "description": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol\u2026 The post GPT-6.3 Astra in GitHub Copilot appeared first on The GitHub Blog .",
-      "link": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
-      "published": "2026-12-12T00:36:06Z",
+      "title": "GitHub Copilot now supports computer use in cloud sessions",
+      "description": "You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine. The post GitHub Copilot now supports computer use in cloud sessions appeared first on The GitHub Blog .",
+      "link": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+      "published": "2026-12-15T15:42:40Z",
       "tags": [
         "release",
         "copilot"
@@ -1608,17 +1592,15 @@
       "highlight": false
     },
     {
-      "id": "c3c13bb71344",
+      "id": "02fd53cd5090",
       "source": "github",
-      "title": "Improvements to GitHub Copilot usage reporting",
-      "description": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co\u2026 The post Improvements to GitHub Copilot usage reporting appeared first on The GitHub Blog .",
-      "link": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
-      "published": "2026-12-12T00:11:13Z",
+      "title": "Agent Merge in the cloud adds review fixes and easier rollout",
+      "description": "With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and\u2026 The post Agent Merge in the cloud adds review fixes and easier rollout appeared first on The GitHub Blog .",
+      "link": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+      "published": "2026-12-15T15:42:40Z",
       "tags": [
         "improvement",
-        "copilot",
-        "enterprise management tools",
-        "account management"
+        "copilot"
       ],
       "surfaces": [],
       "is_copilot": true,
@@ -1628,15 +1610,14 @@
       "highlight": false
     },
     {
-      "id": "bcd3a34d6a74",
+      "id": "2c869848a53d",
       "source": "github",
-      "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
-      "description": "GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you. The post GitHub Desktop 4.0: Copilot-assisted and per-account commits appeared first on The GitHub Blog .",
-      "link": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
-      "published": "2026-12-10T17:56:49Z",
+      "title": "Copilot Automations: easier sharing and new tools",
+      "description": "You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches. The post Copilot Automations: easier sharing and new tools appeared first on The GitHub Blog .",
+      "link": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
+      "published": "2026-12-15T15:42:40Z",
       "tags": [
-        "release",
-        "client apps",
+        "improvement",
         "copilot"
       ],
       "surfaces": [],
@@ -1988,7 +1969,7 @@
       "title": "Visual Studio (Preview): Version 17.14.39",
       "description": "Released August 18th, 2026 Top bug fixesFrom the communityVisual Studio 2022 closes with ServiceHub.DataWarehouseHost.exe fail-fast popupFeedback Ticket",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview"
       ],
@@ -2005,7 +1986,7 @@
       "title": "Visual Studio (Preview): Version 17.14.33",
       "description": "Released May 20th, 2026 Top bug fixesFrom the communityUpdated localization experience for this release",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview"
       ],
@@ -2022,7 +2003,7 @@
       "title": "Visual Studio (Preview): Version 17.14.23",
       "description": "Released December 16th, 2025 Top bug fixesFrom the communitySearch is broken in the MCP Registries windowFeedback ticketUpdated vcpkg to2025-11-19",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview"
       ],
@@ -2039,7 +2020,7 @@
       "title": "Visual Studio (Preview): Version 17.14.21",
       "description": "Released November 19th, 2025 Top bug fixesFrom the communityFix LINK : fatal error LNK1000 when rebuilding project with incremental linking enabled.Feedback ticketFixed an incorrect codegen issue with ternary expressions involving expressions with arrays of different types.Feedback ticketASAN reorders validation calls leading to false negativesFeedback ticketSanitizer Coverage Blocklist BrokenFeedback ticketC4319 not emitted when compiling C codeFeedback ticketC++/CLI - inline namespace does not",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview"
       ],
@@ -2056,7 +2037,7 @@
       "title": "Visual Studio (Preview): Version 17.14.18",
       "description": "Released October 20th, 2025 Top bug fixesFrom the communityThe XAML editor will no longer mark nested classes as an error within {x:Static} and {x:Type} markup extensions. For example, {x:Static p:Class+Nested.Value} would be squiggled as an error even when it's valid.Feedback ticketSpell checker should split words between Lo and Ll/Lu categoriesFeedback ticketIn Visual Studio 17.14.13, .NET C# error squiggles are not showing in BlendFeedback ticketNew Visual Studio 2022 Updates Include LibCurl ",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview"
       ],
@@ -2073,7 +2054,7 @@
       "title": "Visual Studio (Preview): Version 17.14.16",
       "description": "Released September 23rd, 2025 Top bug fixesFrom the communityNuget Package Manager for Project -> Connect To Feed SpamFeedback ticketUsing UseDynamicDebugging makes link.exe return error 1422 and forget how to report error detailsFeedback ticketUnable to view existing TFVC check in policyFeedback ticket",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview"
       ],
@@ -2090,7 +2071,7 @@
       "title": "Visual Studio (Preview): Version 17.14.14",
       "description": "Released September 9th, 2025 Top bug fixesFrom the communitySymbols download no longer workingFeedback ticketFixed an issue with the value category of member accesses.Feedback ticketFixed an issue with the value category of arrays.Feedback ticketFixed an ICE related to an incorrectly determined value category of an array.Feedback ticketFixed an issue where MSBuild would produce an internal error instead of reporting a build message when glob expansion failed..NET runtime is updated to 8.0.20 and",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview"
       ],
@@ -2107,7 +2088,7 @@
       "title": "Visual Studio (Preview): Version 17.14.11",
       "description": "Released August 4th, 2025 Top bug fixesFrom the communityFalse positive lifetime code analysis warning C26849: Don't dereference an invalid pointer (lifetime.1).Feedback ticketFixed legality checks for SIMD optimization.Feedback ticketRegression from 19.43: link.exe crashes during PDB generation with long symbolsFeedback ticketFixed incorrect chkstk calls on ARM64EC with /Gs0.Feedback ticketEnvironments in http-client.env.json are not picked up (since update to Visual Studio 17.14.0)Feedback tic",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview"
       ],
@@ -2124,7 +2105,7 @@
       "title": "Visual Studio (Preview): Version 17.14.4",
       "description": "Released June 3rd, 2025 Top bug fixesFrom the communityType or Namespace Can't Be Found Error on the Razor's PageModelFeedback ticketVS 2022 17.14 p1.1 cannot complete a build. \"error D8040: error creating or communicating with child process.\"Feedback ticket#include completion no longer suggests files or folders in pathFeedback ticketVisual Studio kept on asking me to re-enter credential [expansion.microsoft.com tenant blocked]Feedback ticket",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview"
       ],
@@ -2141,7 +2122,7 @@
       "title": "Visual Studio (Preview): Version 17.14.3",
       "description": "Released May 28th, 2025 Top bug fixesFrom the communityProblem storing COleDateTime with RFX_DateFeedback ticketAndroid launch options are missingFeedback ticketWhen I create a new script in Unity and open VS again for editing, all the previously fixed tabs disappear.Feedback ticketI have to restart VS each time I change something in code (Xamarin)Feedback ticketChanging git branches causes open files to be closedFeedback ticket\"Quick Action & Refactoring > Create Definition\" not working in 17.1",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview"
       ],
@@ -2158,7 +2139,7 @@
       "title": "Visual Studio (Preview): Version 17.14.2",
       "description": "Released May 22nd, 2025 Top bug fixesFrom the communityFixed an issue where VS will crash if opening a Solution containing C++ projects via a UNC path.Feedback ticket",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview"
       ],
@@ -2175,7 +2156,7 @@
       "title": "Visual Studio (Preview): Version 17.14.1",
       "description": "Released May 21th, 2025 Top bug fixesFrom the communityFeature 'xxx' is currently unavailable due to an internal error. System.NotSupportedException : The given path's format is not supported.Feedback ticketFixed an issue that occurs when creating an upload package for the Microsoft Store.Feedback ticketFixed an issue with the Razor source generator that could cause it to fail to run with aSystem.ArgumentOutOfRangeException.Fixed an issue that addresses a hang that occurred when closing a resour",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview"
       ],
@@ -2192,7 +2173,7 @@
       "title": "Visual Studio (GA): Version 17.14.3",
       "description": "Released May 28th, 2025 Top bug fixesFrom the communityProblem storing COleDateTime with RFX_DateFeedback ticketAndroid launch options are missingFeedback ticketWhen I create a new script in Unity and open VS again for editing, all the previously fixed tabs disappear.Feedback ticketI have to restart VS each time I change something in code (Xamarin)Feedback ticketChanging git branches causes open files to be closedFeedback ticket\"Quick Action & Refactoring > Create Definition\" not working in 17.1",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga"
       ],
@@ -2204,27 +2185,12 @@
       "highlight": false
     },
     {
-      "id": "06b11ea9d815",
-      "source": "vscode",
-      "title": "VS Code v1_150: Source control",
-      "description": "Support for SHA-256 repositories VS Code now supports Git repositories that use SHA-256 object IDs (64-character commit hashes), which are available inpublic preview on GitHub. You can work with SHA-256 repositories across the built-in Git integration and agent workflows just as you do with SHA-1 repositories.",
-      "link": "https://code.visualstudio.com/updates/v1_150",
-      "published": "2026-12-15T00:47:03.955429Z",
-      "tags": [],
-      "surfaces": [],
-      "is_copilot": false,
-      "score": 20,
-      "severity": "low",
-      "ai_summary": "",
-      "highlight": false
-    },
-    {
       "id": "3628edd5c7e2",
       "source": "visualstudio",
       "title": "Visual Studio (Preview): In this article",
       "description": "",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview"
       ],
@@ -2241,7 +2207,7 @@
       "title": "Visual Studio (Preview): Features",
       "description": "Explore the latest enhancements and updates in Visual Studio 2022 version 17.14. This section provides detailed information on new features, improvements, and tools available in this release. IDE MCP Authentication ManagementYou can now manage authentication credentials for MCP servers in a unified experience in Visual Studio.You can now manage authentication credentials for MCP servers in one place in Visual Studio, including credentials from outside the Visual Studio Keychain like Microsoft an",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview"
       ],
@@ -2258,10 +2224,25 @@
       "title": "Visual Studio (Preview): Additional resources",
       "description": "",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes-preview",
-      "published": "2026-12-15T00:47:01.276816Z",
+      "published": "2026-12-16T01:58:20.971750Z",
       "tags": [
         "preview"
       ],
+      "surfaces": [],
+      "is_copilot": false,
+      "score": 20,
+      "severity": "low",
+      "ai_summary": "",
+      "highlight": false
+    },
+    {
+      "id": "a418061f10a2",
+      "source": "vscode",
+      "title": "VS Code v1_152: December 11, 2026",
+      "description": "Add aClear Conditionaction for source breakpoints to clear condition and hit-count expressions without removing log messages.#111670: Consider adding a clear condition optionReport invalidserverReadyAction.patternregular expressions inlaunch.jsonand prevent the launch from continuing.#71145: Debug: Server ready action pattern should have validation We really appreciate people trying our new features as soon as they are ready, so check back here often and learn what's new.",
+      "link": "https://code.visualstudio.com/updates/v1_152",
+      "published": "2026-12-16T01:58:19.518996Z",
+      "tags": [],
       "surfaces": [],
       "is_copilot": false,
       "score": 20,
@@ -2275,7 +2256,7 @@
       "title": "Visual Studio (GA): Features",
       "description": "Explore the latest enhancements and updates in Visual Studio 2022 version 17.14. This section provides detailed information on new features, improvements, and tools available in this release. IDE MCP Authentication ManagementYou can now manage authentication credentials for MCP servers in a unified experience in Visual Studio.You can now manage authentication credentials for MCP servers in one place in Visual Studio, including credentials from outside the Visual Studio Keychain like Microsoft an",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga"
       ],
@@ -2287,15 +2268,33 @@
       "highlight": false
     },
     {
-      "id": "20826cff8d15",
+      "id": "ceff02a730a6",
       "source": "github",
-      "title": "Issue statuses and repository boards preview improvements",
-      "description": "Since launching the public preview of issue statuses and repository boards, we've made several improvements based on your feedback. The post Issue statuses and repository boards preview improvements appeared first on The GitHub Blog .",
-      "link": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/",
-      "published": "2026-12-10T19:43:04Z",
+      "title": "GitHub Enterprise Server 3.23 is now generally available",
+      "description": "GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release: The post GitHub Enterprise Server 3.23 is now generally available appeared first on The GitHub Blog .",
+      "link": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/",
+      "published": "2026-12-15T20:55:08Z",
       "tags": [
-        "improvement",
-        "projects and issues"
+        "release",
+        "enterprise management tools"
+      ],
+      "surfaces": [],
+      "is_copilot": false,
+      "score": 20,
+      "severity": "low",
+      "ai_summary": "",
+      "highlight": false
+    },
+    {
+      "id": "2887519e3c9f",
+      "source": "github",
+      "title": "Pull request artifacts are now in public preview",
+      "description": "Pull requests now have an Artifacts tab, a dedicated place for people, apps, and agents to attach analysis, demos, and other kinds of interactive evidence about a change. Pull request artifacts are n\u2026 The post Pull request artifacts are now in public preview appeared first on The GitHub Blog .",
+      "link": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
+      "published": "2026-12-15T15:42:40Z",
+      "tags": [
+        "release",
+        "collaboration tools"
       ],
       "surfaces": [],
       "is_copilot": false,
@@ -2318,6 +2317,23 @@
       "surfaces": [],
       "is_copilot": false,
       "score": 20,
+      "severity": "low",
+      "ai_summary": "",
+      "highlight": false
+    },
+    {
+      "id": "0e0ec4c85a6d",
+      "source": "vscode",
+      "title": "VS Code v1_151: Editor experience",
+      "description": "Rust-based WebAssembly diff algorithm enabled by default Settings:diffEditor.diffAlgorithmOpen in VS CodeOpen in VS Code Insiders,mergeEditor.diffAlgorithmOpen in VS CodeOpen in VS Code Insiders The Rust-based WebAssembly diff algorithm (@vscode/diff), introduced inVS Code 1.148, is now the default diff algorithm across VS Code. It computes diffs faster and more reliably, which is especially noticeable on large files or when reviewing multiple heavily modified files in the multi-file diff editor",
+      "link": "https://code.visualstudio.com/updates/v1_151",
+      "published": "2026-12-16T01:58:20.082278Z",
+      "tags": [
+        "editor"
+      ],
+      "surfaces": [],
+      "is_copilot": false,
+      "score": 15,
       "severity": "low",
       "ai_summary": "",
       "highlight": false
@@ -2348,7 +2364,7 @@
       "title": "Visual Studio (GA): Version 17.14.39",
       "description": "Released August 18th, 2026 Top bug fixesFrom the communityVisual Studio 2022 closes with ServiceHub.DataWarehouseHost.exe fail-fast popupFeedback Ticket",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga"
       ],
@@ -2365,7 +2381,7 @@
       "title": "Visual Studio (GA): Version 17.14.33",
       "description": "Released May 20th, 2026 Top bug fixesFrom the communityUpdated localization experience for this release",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga"
       ],
@@ -2382,7 +2398,7 @@
       "title": "Visual Studio (GA): Version 17.14.23",
       "description": "Released December 16th, 2025 Top bug fixesFrom the communitySearch is broken in the MCP Registries windowFeedback ticketUpdated vcpkg to2025-11-19",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga"
       ],
@@ -2399,7 +2415,7 @@
       "title": "Visual Studio (GA): Version 17.14.21",
       "description": "Released November 19th, 2025 Top bug fixesFrom the communityFix LINK : fatal error LNK1000 when rebuilding project with incremental linking enabled.Feedback ticketFixed an incorrect codegen issue with ternary expressions involving expressions with arrays of different types.Feedback ticketASAN reorders validation calls leading to false negativesFeedback ticketSanitizer Coverage Blocklist BrokenFeedback ticketC4319 not emitted when compiling C codeFeedback ticketC++/CLI - inline namespace does not",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga"
       ],
@@ -2416,7 +2432,7 @@
       "title": "Visual Studio (GA): Version 17.14.18",
       "description": "Released October 20th, 2025 Top bug fixesFrom the communityThe XAML editor will no longer mark nested classes as an error within {x:Static} and {x:Type} markup extensions. For example, {x:Static p:Class+Nested.Value} would be squiggled as an error even when it's valid.Feedback ticketSpell checker should split words between Lo and Ll/Lu categoriesFeedback ticketIn Visual Studio 17.14.13, .NET C# error squiggles are not showing in BlendFeedback ticketNew Visual Studio 2022 Updates Include LibCurl ",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga"
       ],
@@ -2433,7 +2449,7 @@
       "title": "Visual Studio (GA): Version 17.14.16",
       "description": "Released September 23rd, 2025 Top bug fixesFrom the communityNuget Package Manager for Project -> Connect To Feed SpamFeedback ticketUsing UseDynamicDebugging makes link.exe return error 1422 and forget how to report error detailsFeedback ticketUnable to view existing TFVC check in policyFeedback ticket",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga"
       ],
@@ -2450,7 +2466,7 @@
       "title": "Visual Studio (GA): Version 17.14.14",
       "description": "Released September 9th, 2025 Top bug fixesFrom the communitySymbols download no longer workingFeedback ticketFixed an issue with the value category of member accesses.Feedback ticketFixed an issue with the value category of arrays.Feedback ticketFixed an ICE related to an incorrectly determined value category of an array.Feedback ticketFixed an issue where MSBuild would produce an internal error instead of reporting a build message when glob expansion failed..NET runtime is updated to 8.0.20 and",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga"
       ],
@@ -2467,7 +2483,7 @@
       "title": "Visual Studio (GA): Version 17.14.11",
       "description": "Released August 4th, 2025 Top bug fixesFrom the communityFalse positive lifetime code analysis warning C26849: Don't dereference an invalid pointer (lifetime.1).Feedback ticketFixed legality checks for SIMD optimization.Feedback ticketRegression from 19.43: link.exe crashes during PDB generation with long symbolsFeedback ticketFixed incorrect chkstk calls on ARM64EC with /Gs0.Feedback ticketEnvironments in http-client.env.json are not picked up (since update to Visual Studio 17.14.0)Feedback tic",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga"
       ],
@@ -2484,7 +2500,7 @@
       "title": "Visual Studio (GA): Version 17.14.4",
       "description": "Released June 3rd, 2025 Top bug fixesFrom the communityType or Namespace Can't Be Found Error on the Razor's PageModelFeedback ticketVS 2022 17.14 p1.1 cannot complete a build. \"error D8040: error creating or communicating with child process.\"Feedback ticket#include completion no longer suggests files or folders in pathFeedback ticketVisual Studio kept on asking me to re-enter credential [expansion.microsoft.com tenant blocked]Feedback ticket",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga"
       ],
@@ -2501,7 +2517,7 @@
       "title": "Visual Studio (GA): Version 17.14.2",
       "description": "Released May 22nd, 2025 Top bug fixesFrom the communityFixed an issue where VS will crash if opening a Solution containing C++ projects via a UNC path.Feedback ticket",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga"
       ],
@@ -2518,7 +2534,7 @@
       "title": "Visual Studio (GA): Version 17.14.1",
       "description": "Released May 21th, 2025 Top bug fixesFrom the communityFeature 'xxx' is currently unavailable due to an internal error. System.NotSupportedException : The given path's format is not supported.Feedback ticketFixed an issue that occurs when creating an upload package for the Microsoft Store.Feedback ticketFixed an issue with the Razor source generator that could cause it to fail to run with aSystem.ArgumentOutOfRangeException.Fixed an issue that addresses a hang that occurred when closing a resour",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga"
       ],
@@ -2530,198 +2546,12 @@
       "highlight": false
     },
     {
-      "id": "fba6988fd709",
-      "source": "vscode",
-      "title": "VS Code v1_150: Help",
-      "description": "SupportLicense",
-      "link": "https://code.visualstudio.com/updates/v1_150",
-      "published": "2026-12-15T00:47:03.955570Z",
-      "tags": [],
-      "surfaces": [],
-      "is_copilot": false,
-      "score": 10,
-      "severity": "low",
-      "ai_summary": "",
-      "highlight": false
-    },
-    {
-      "id": "c76cd53f0339",
-      "source": "vscode",
-      "title": "VS Code v1_150: Legal",
-      "description": "PrivacyTerms of Use",
-      "link": "https://code.visualstudio.com/updates/v1_150",
-      "published": "2026-12-15T00:47:03.955557Z",
-      "tags": [],
-      "surfaces": [],
-      "is_copilot": false,
-      "score": 10,
-      "severity": "low",
-      "ai_summary": "",
-      "highlight": false
-    },
-    {
-      "id": "7329764ac0fb",
-      "source": "vscode",
-      "title": "VS Code v1_150: Watch & listen",
-      "description": "YouTubePodcastTikTokInstagram",
-      "link": "https://code.visualstudio.com/updates/v1_150",
-      "published": "2026-12-15T00:47:03.955544Z",
-      "tags": [],
-      "surfaces": [],
-      "is_copilot": false,
-      "score": 10,
-      "severity": "low",
-      "ai_summary": "",
-      "highlight": false
-    },
-    {
-      "id": "d799ba2c687a",
-      "source": "vscode",
-      "title": "VS Code v1_150: Community",
-      "description": "GitHubRedditXBlueskyLinkedIn",
-      "link": "https://code.visualstudio.com/updates/v1_150",
-      "published": "2026-12-15T00:47:03.955530Z",
-      "tags": [],
-      "surfaces": [],
-      "is_copilot": false,
-      "score": 10,
-      "severity": "low",
-      "ai_summary": "",
-      "highlight": false
-    },
-    {
-      "id": "9186cca68da6",
-      "source": "vscode",
-      "title": "VS Code v1_150: Extension authoring",
-      "description": "Finalizedworkspace.isAgentManaged Theworkspace.isAgentManagedAPI is now finalized, letting extensions determine if the current workspace is managed by an agent. Currently, this means that the workspace is in the Agents Window.",
-      "link": "https://code.visualstudio.com/updates/v1_150",
-      "published": "2026-12-15T00:47:03.955477Z",
-      "tags": [
-        "extensions"
-      ],
-      "surfaces": [],
-      "is_copilot": false,
-      "score": 10,
-      "severity": "low",
-      "ai_summary": "",
-      "highlight": false
-    },
-    {
-      "id": "98f267675689",
-      "source": "vscode",
-      "title": "VS Code v1_150: Debugging",
-      "description": "Add debug session context to chat Diagnose and fix bugs with an agent by attaching a running debug session or paused debugger items to a prompt in the Chat view. In an editor window's Chat view, selectAdd Context(+) >Debug Sessionto attach a running or paused session, or right-click a session inCall Stackor an item inVariablesorWatchand selectAdd to Chat.",
-      "link": "https://code.visualstudio.com/updates/v1_150",
-      "published": "2026-12-15T00:47:03.955453Z",
-      "tags": [
-        "debugging"
-      ],
-      "surfaces": [],
-      "is_copilot": false,
-      "score": 10,
-      "severity": "low",
-      "ai_summary": "",
-      "highlight": false
-    },
-    {
-      "id": "a2897291eab3",
-      "source": "vscode",
-      "title": "VS Code v1_150: Editor experience",
-      "description": "Cards in the multi diff editor Setting:multiDiffEditor.experimental.variantOpen in VS CodeOpen in VS Code Insiders Review multi-file changes by file in the multi diff editor, which displays each file in its own card, for example when you view all changes of a commit. To go back to the previous layout, setmultiDiffEditor.experimental.variantOpen in VS CodeOpen in VS Code InsiderstonoCards.",
-      "link": "https://code.visualstudio.com/updates/v1_150",
-      "published": "2026-12-15T00:47:03.955405Z",
-      "tags": [
-        "editor"
-      ],
-      "surfaces": [],
-      "is_copilot": false,
-      "score": 10,
-      "severity": "low",
-      "ai_summary": "",
-      "highlight": false
-    },
-    {
-      "id": "4065bae75fa1",
-      "source": "vscode",
-      "title": "VS Code v1_150: Agent sandboxing",
-      "description": "Repair missing sandbox dependencies on Linux agent hosts Whenagent sandboxingis enabled on a Linux agent host (such as a remote Linux host, WSL, or local Linux machine), it requires system dependencies like Bubblewrap (bwrap) andslirp4netns. Previously, if any of these dependencies were missing, you had to leave chat to install or configure them. Now, the sandbox warning banner in chat includes a repair action. SelectingRepairchecks what is missing on that host and walks you through fixing it:",
-      "link": "https://code.visualstudio.com/updates/v1_150",
-      "published": "2026-12-15T00:47:03.955359Z",
-      "tags": [],
-      "surfaces": [],
-      "is_copilot": false,
-      "score": 10,
-      "severity": "low",
-      "ai_summary": "",
-      "highlight": false
-    },
-    {
-      "id": "1f025ec3246b",
-      "source": "vscode",
-      "title": "VS Code v1_150: Agent sessions",
-      "description": "Continue sessions on the web or on your phone (Experimental) Setting:chat.agentHost.openOnWebAndMobile.enabledOpen in VS CodeOpen in VS Code Insiders Keep a code-change session moving when you step away from your development machine by checking the agent's progress or answering its questions. Scan a QR code to continue the session in GitHub Mobile, or open it in the Agents window in your browser.",
-      "link": "https://code.visualstudio.com/updates/v1_150",
-      "published": "2026-12-15T00:47:03.955327Z",
-      "tags": [],
-      "surfaces": [],
-      "is_copilot": false,
-      "score": 10,
-      "severity": "low",
-      "ai_summary": "",
-      "highlight": false
-    },
-    {
-      "id": "8d929fd6aa64",
-      "source": "vscode",
-      "title": "VS Code v1_150: Agents",
-      "description": "Multi-root workspace support (Experimental) Setting:sessions.workspaces.enabledOpen in VS CodeOpen in VS Code Insiders Tasks often span more than one folder or repository. You can work across multiple local folders and Git repositories in a single Agents window session, either by adding folders on the fly to a session or by saving reusable workspaces.",
-      "link": "https://code.visualstudio.com/updates/v1_150",
-      "published": "2026-12-15T00:47:03.955282Z",
-      "tags": [],
-      "surfaces": [],
-      "is_copilot": false,
-      "score": 10,
-      "severity": "low",
-      "ai_summary": "",
-      "highlight": false
-    },
-    {
-      "id": "3d917c13a043",
-      "source": "vscode",
-      "title": "VS Code v1_150: Release highlights",
-      "description": "This week, working across folders and repositories no longer requires separate sessions. Keep working from your phone or browser, and give agents the runtime context they need to help diagnose bugs.",
-      "link": "https://code.visualstudio.com/updates/v1_150",
-      "published": "2026-12-15T00:47:03.955234Z",
-      "tags": [],
-      "surfaces": [],
-      "is_copilot": false,
-      "score": 10,
-      "severity": "low",
-      "ai_summary": "",
-      "highlight": false
-    },
-    {
-      "id": "aa9852f6391f",
-      "source": "vscode",
-      "title": "VS Code v1_150: Downloads for 1.150.0",
-      "description": "",
-      "link": "https://code.visualstudio.com/updates/v1_150",
-      "published": "2026-12-15T00:47:03.955183Z",
-      "tags": [],
-      "surfaces": [],
-      "is_copilot": false,
-      "score": 10,
-      "severity": "low",
-      "ai_summary": "",
-      "highlight": false
-    },
-    {
       "id": "16f4dc03ac14",
       "source": "vscode",
       "title": "VS Code v1_151: Help",
       "description": "SupportLicense",
       "link": "https://code.visualstudio.com/updates/v1_151",
-      "published": "2026-12-15T00:47:03.558653Z",
+      "published": "2026-12-16T01:58:20.082486Z",
       "tags": [],
       "surfaces": [],
       "is_copilot": false,
@@ -2736,7 +2566,7 @@
       "title": "VS Code v1_151: Legal",
       "description": "PrivacyTerms of Use",
       "link": "https://code.visualstudio.com/updates/v1_151",
-      "published": "2026-12-15T00:47:03.558640Z",
+      "published": "2026-12-16T01:58:20.082465Z",
       "tags": [],
       "surfaces": [],
       "is_copilot": false,
@@ -2751,7 +2581,7 @@
       "title": "VS Code v1_151: Watch & listen",
       "description": "YouTubePodcastTikTokInstagram",
       "link": "https://code.visualstudio.com/updates/v1_151",
-      "published": "2026-12-15T00:47:03.558626Z",
+      "published": "2026-12-16T01:58:20.082443Z",
       "tags": [],
       "surfaces": [],
       "is_copilot": false,
@@ -2766,7 +2596,7 @@
       "title": "VS Code v1_151: Community",
       "description": "GitHubRedditXBlueskyLinkedIn",
       "link": "https://code.visualstudio.com/updates/v1_151",
-      "published": "2026-12-15T00:47:03.558611Z",
+      "published": "2026-12-16T01:58:20.082412Z",
       "tags": [],
       "surfaces": [],
       "is_copilot": false,
@@ -2776,12 +2606,12 @@
       "highlight": false
     },
     {
-      "id": "c25328e56574",
+      "id": "d7d866bd925f",
       "source": "vscode",
-      "title": "VS Code v1_151: December 8, 2026",
-      "description": "The notebook Accessible View announces the current cell's position and lets you move between cells with text output without leaving the view.#188535: Allow navigation between output cells in notebooks in the accessible view,#189362: [Accessibility] Display cell index number in Accessible View for Jupyter Notebook outputThe experimental workspace editor in the Agents window warns when another workspace uses the same folders, helping you avoid confusing duplicates.#352480: New Workspace... doesn't",
+      "title": "VS Code v1_151: Thank you",
+      "description": "Contributions tovscode: @SimonSiefke (Simon Siefke)perf: decode IPC message bodies only on the side that handles themPR #351601fix: memory leak in customizationsTelemetryServicePR #351604fix: memory leak in chatSideChatServicePR #351605fix: memory leak in decorationAddon._registeredMenuItemsPR #352274fix: memory leak in chat input decorationsPR #351612fix: memory leak in sessionsTelemetryContributionPR #351608 Issue tracking",
       "link": "https://code.visualstudio.com/updates/v1_151",
-      "published": "2026-12-15T00:47:03.558594Z",
+      "published": "2026-12-16T01:58:20.082386Z",
       "tags": [],
       "surfaces": [],
       "is_copilot": false,
@@ -2791,12 +2621,29 @@
       "highlight": false
     },
     {
-      "id": "dfa1f89055f7",
+      "id": "f84c793ccefb",
       "source": "vscode",
-      "title": "VS Code v1_151: December 9, 2026",
-      "description": "Add an option to middle-click links in Chat or the Markdown editor to open them in a modal editor without changing your editor layout.#351652: Add setting workbench.editor.openLinksInModalOnMiddleClick to open links in a modal editorUse Alt and a button's access key to activate it in custom dialogs on Windows and Linux.#352067: A11y: support access keys (mnemonics) in custom dialogsAttach test results to a local Agent Host session in the editor window or useFix Test Failureto ask the agent to in",
+      "title": "VS Code v1_151: Debugging",
+      "description": "JavaScript debugger Support for in-browser remote debugging Previously, attaching an external debugger to a browser required starting it with specific process arguments. Edge and Chrome recently added support for remote debugging atedge://inspectandchrome://inspect.",
       "link": "https://code.visualstudio.com/updates/v1_151",
-      "published": "2026-12-15T00:47:03.558565Z",
+      "published": "2026-12-16T01:58:20.082311Z",
+      "tags": [
+        "debugging"
+      ],
+      "surfaces": [],
+      "is_copilot": false,
+      "score": 10,
+      "severity": "low",
+      "ai_summary": "",
+      "highlight": false
+    },
+    {
+      "id": "07e0a6dfbc0b",
+      "source": "vscode",
+      "title": "VS Code v1_151: Agents",
+      "description": "Run Dev Containers with Apple container (Experimental) Settings:chat.agentHost.devContainer.appleContainer.enabledOpen in VS CodeOpen in VS Code Insiders,chat.agentHost.devContainer.containerEngineOpen in VS CodeOpen in VS Code Insiders On Apple silicon Macs running macOS 26 or later, Dev Containers in the Agents window can run withApple container, Apple'scontainerCLI. This means you don't need Docker on your machine.",
+      "link": "https://code.visualstudio.com/updates/v1_151",
+      "published": "2026-12-16T01:58:20.082158Z",
       "tags": [],
       "surfaces": [],
       "is_copilot": false,
@@ -2806,12 +2653,132 @@
       "highlight": false
     },
     {
-      "id": "34642183d306",
+      "id": "11e25c7289b6",
       "source": "vscode",
-      "title": "VS Code v1_151: December 10, 2026",
-      "description": "Add experimental support for scheduling automations on computers shared through GitHub Environments when both the client and host opt in.#348590: Support automations on GitHub environments.Insert Markdown blocks such as tables and code blocks from the+menu beside a blank line in the Markdown editor.#328935: Markdown editor: Add discoverable block authoring affordancesIn the experimental bring-your-own-model support for remote agent sessions, use API-key endpoints onlocalhostor a private network ",
+      "title": "VS Code v1_151: Agent sessions",
+      "description": "GitHub Environments are generally available GitHub environmentslet you share your development machine so you can access it remotely and continue agent sessions from another device, such as with the GitHub Mobile app. The sessions run on the host machine, so it must stay online for the remote agent sessions to continue.",
       "link": "https://code.visualstudio.com/updates/v1_151",
-      "published": "2026-12-15T00:47:03.558539Z",
+      "published": "2026-12-16T01:58:20.082075Z",
+      "tags": [],
+      "surfaces": [],
+      "is_copilot": false,
+      "score": 10,
+      "severity": "low",
+      "ai_summary": "",
+      "highlight": false
+    },
+    {
+      "id": "5c2f1ec7bc82",
+      "source": "vscode",
+      "title": "VS Code v1_151: Release highlights",
+      "description": "This week, keep agent work moving when you switch devices or disconnect, and spend less time writing Markdown syntax.",
+      "link": "https://code.visualstudio.com/updates/v1_151",
+      "published": "2026-12-16T01:58:20.082010Z",
+      "tags": [],
+      "surfaces": [],
+      "is_copilot": false,
+      "score": 10,
+      "severity": "low",
+      "ai_summary": "",
+      "highlight": false
+    },
+    {
+      "id": "a53ced02c67a",
+      "source": "vscode",
+      "title": "VS Code v1_151: Downloads for 1.151.0",
+      "description": "",
+      "link": "https://code.visualstudio.com/updates/v1_151",
+      "published": "2026-12-16T01:58:20.081953Z",
+      "tags": [],
+      "surfaces": [],
+      "is_copilot": false,
+      "score": 10,
+      "severity": "low",
+      "ai_summary": "",
+      "highlight": false
+    },
+    {
+      "id": "0a21693b289a",
+      "source": "vscode",
+      "title": "VS Code v1_152: Help",
+      "description": "SupportLicense",
+      "link": "https://code.visualstudio.com/updates/v1_152",
+      "published": "2026-12-16T01:58:19.519112Z",
+      "tags": [],
+      "surfaces": [],
+      "is_copilot": false,
+      "score": 10,
+      "severity": "low",
+      "ai_summary": "",
+      "highlight": false
+    },
+    {
+      "id": "b3c3cc19efa5",
+      "source": "vscode",
+      "title": "VS Code v1_152: Legal",
+      "description": "PrivacyTerms of Use",
+      "link": "https://code.visualstudio.com/updates/v1_152",
+      "published": "2026-12-16T01:58:19.519075Z",
+      "tags": [],
+      "surfaces": [],
+      "is_copilot": false,
+      "score": 10,
+      "severity": "low",
+      "ai_summary": "",
+      "highlight": false
+    },
+    {
+      "id": "33ce420b8df8",
+      "source": "vscode",
+      "title": "VS Code v1_152: Watch & listen",
+      "description": "YouTubePodcastTikTokInstagram",
+      "link": "https://code.visualstudio.com/updates/v1_152",
+      "published": "2026-12-16T01:58:19.519052Z",
+      "tags": [],
+      "surfaces": [],
+      "is_copilot": false,
+      "score": 10,
+      "severity": "low",
+      "ai_summary": "",
+      "highlight": false
+    },
+    {
+      "id": "8c08f9babad8",
+      "source": "vscode",
+      "title": "VS Code v1_152: Community",
+      "description": "GitHubRedditXBlueskyLinkedIn",
+      "link": "https://code.visualstudio.com/updates/v1_152",
+      "published": "2026-12-16T01:58:19.519026Z",
+      "tags": [],
+      "surfaces": [],
+      "is_copilot": false,
+      "score": 10,
+      "severity": "low",
+      "ai_summary": "",
+      "highlight": false
+    },
+    {
+      "id": "e1ac8ab7fe82",
+      "source": "vscode",
+      "title": "VS Code v1_152: December 14, 2026",
+      "description": "Add support for tinting monochrome SVG extension icons with the current theme's icon foreground color through the opt-inicon.tintcontribution property.#111985: SVG icons look different than codiconsAdd thepanel.foregroundtheme color to customize panel text independently from sidebar text.#350460: New Color Customization Option panel.foreground",
+      "link": "https://code.visualstudio.com/updates/v1_152",
+      "published": "2026-12-16T01:58:19.518949Z",
+      "tags": [],
+      "surfaces": [],
+      "is_copilot": false,
+      "score": 10,
+      "severity": "low",
+      "ai_summary": "",
+      "highlight": false
+    },
+    {
+      "id": "e61dbe874a88",
+      "source": "vscode",
+      "title": "VS Code v1_152: December 15, 2026",
+      "description": "Extend the default Dev Container idle timeout to 15 minutes, show idle-stopped containers as stopped, and restart them when you interact with them.#353277: Dev Container idle timeout feels aggressive and the disconnected UX looks like a failure",
+      "link": "https://code.visualstudio.com/updates/v1_152",
+      "published": "2026-12-16T01:58:19.518885Z",
       "tags": [],
       "surfaces": [],
       "is_copilot": false,
@@ -2826,7 +2793,7 @@
       "title": "Visual Studio (GA): In this article",
       "description": "",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga"
       ],
@@ -2843,9 +2810,65 @@
       "title": "Visual Studio (GA): Additional resources",
       "description": "",
       "link": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
-      "published": "2026-12-15T00:47:00.616940Z",
+      "published": "2026-12-16T01:58:19.327185Z",
       "tags": [
         "ga"
+      ],
+      "surfaces": [],
+      "is_copilot": false,
+      "score": 10,
+      "severity": "low",
+      "ai_summary": "",
+      "highlight": false
+    },
+    {
+      "id": "77c3c283318a",
+      "source": "github",
+      "title": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+      "description": "GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository\u2026 The post GitHub Enterprise Cloud with data residency in India and Brazil is generally available appeared first on The GitHub Blog .",
+      "link": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/",
+      "published": "2026-12-15T21:10:27Z",
+      "tags": [
+        "release",
+        "enterprise management tools"
+      ],
+      "surfaces": [],
+      "is_copilot": false,
+      "score": 10,
+      "severity": "low",
+      "ai_summary": "",
+      "highlight": false
+    },
+    {
+      "id": "b149cb5ce2fb",
+      "source": "jetbrains",
+      "title": "Redefining the IDE: Intelligence, Delivered Everywhere",
+      "description": "Our strategy for the agentic software development lifecycle (SDLC): one code intelligence engine for you and your agents, and the tools to work with both, wherever they run. Developers are spending less and less time in their IDEs. As AI takes on much of what IDEs used to handle on their own, the traditional IDE [\u2026]",
+      "link": "https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/",
+      "published": "2026-12-15T13:57:37Z",
+      "tags": [
+        "code-intelligence",
+        "ide-cli",
+        "jetbrains-focus",
+        "jetbrains-ides"
+      ],
+      "surfaces": [],
+      "is_copilot": false,
+      "score": 10,
+      "severity": "low",
+      "ai_summary": "",
+      "highlight": false
+    },
+    {
+      "id": "cb27f38871db",
+      "source": "neovim",
+      "title": "Neovim Nvim nightly",
+      "description": "```\nNVIM v0.14.0-dev-29+g43e4047e8d\nBuild type: RelWithDebInfo\nLuaJIT 2.1.1795877850\n```\n\n Release notes\n\n- [Changelog](https://github.com/neovim/neovim/commit/43e4047e8dc1fb314984f5f01058c567dc5660ad) (fixes + features)\n- [News](./runtime/doc/news.txt) (`:help news` in Nvim)\n\n Install\n\n Windows\n\n Zip\n\n1. Download nvim-win64.zip (or nvim-win-arm64.zip for ARM)\n2. Extract the zip\n3. Run `nvim.exe` in your terminal\n\n MSI\n\n1. Download nvim-win64.msi (or nvim-win-arm64.m",
+      "link": "https://github.com/neovim/neovim/releases/tag/nightly",
+      "published": "2026-12-15T05:27:51Z",
+      "tags": [
+        "release",
+        "prerelease"
       ],
       "surfaces": [],
       "is_copilot": false,
@@ -2863,42 +2886,6 @@
       "published": "2026-12-14T18:00:00Z",
       "tags": [
         "release"
-      ],
-      "surfaces": [],
-      "is_copilot": false,
-      "score": 10,
-      "severity": "low",
-      "ai_summary": "",
-      "highlight": false
-    },
-    {
-      "id": "cb27f38871db",
-      "source": "neovim",
-      "title": "Neovim Nvim nightly",
-      "description": "```\nNVIM v0.14.0-dev-26+gf6ee388dae\nBuild type: RelWithDebInfo\nLuaJIT 2.1.1795877850\n```\n\n Release notes\n\n- [Changelog](https://github.com/neovim/neovim/commit/f6ee388daee1c62c023de6107b1886764b5942e4) (fixes + features)\n- [News](./runtime/doc/news.txt) (`:help news` in Nvim)\n\n Install\n\n Windows\n\n Zip\n\n1. Download nvim-win64.zip (or nvim-win-arm64.zip for ARM)\n2. Extract the zip\n3. Run `nvim.exe` in your terminal\n\n MSI\n\n1. Download nvim-win64.msi (or nvim-win-arm64.m",
-      "link": "https://github.com/neovim/neovim/releases/tag/nightly",
-      "published": "2026-12-14T05:35:26Z",
-      "tags": [
-        "release",
-        "prerelease"
-      ],
-      "surfaces": [],
-      "is_copilot": false,
-      "score": 10,
-      "severity": "low",
-      "ai_summary": "",
-      "highlight": false
-    },
-    {
-      "id": "58ebb1f8099d",
-      "source": "github",
-      "title": "Issue artifacts are now generally available",
-      "description": "Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizatio\u2026 The post Issue artifacts are now generally available appeared first on The GitHub Blog .",
-      "link": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
-      "published": "2026-12-10T18:37:50Z",
-      "tags": [
-        "release",
-        "projects and issues"
       ],
       "surfaces": [],
       "is_copilot": false,
@@ -3311,24 +3298,6 @@
       "description": "View downloadsView release notes",
       "link": "https://developer.apple.com/news/releases/release-20260918a/",
       "published": "2026-09-18T17:00:00Z",
-      "tags": [
-        "release",
-        "beta"
-      ],
-      "surfaces": [],
-      "is_copilot": false,
-      "score": 10,
-      "severity": "low",
-      "ai_summary": "",
-      "highlight": false
-    },
-    {
-      "id": "6ef326a1eb27",
-      "source": "xcode",
-      "title": "Xcode 27.2 beta (27B5019j)",
-      "description": "View downloadsView release notes",
-      "link": "https://developer.apple.com/news/releases/release-20260916g/",
-      "published": "2026-09-16T17:00:00Z",
       "tags": [
         "release",
         "beta"
@@ -3895,5 +3864,5 @@
       "feed": "https://planet.eclipse.org/planet/rss20.xml"
     }
   },
-  "built_at": "2026-12-15T00:47:04.258114+00:00"
+  "built_at": "2026-12-16T01:58:21.402523+00:00"
 }
